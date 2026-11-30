@@ -1,0 +1,320 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kiosko Benancio</title>
+</head>
+
+<body>
+
+    <a href="#contenido-principal">
+        Saltar al contenido principal
+    </a>
+
+    <header id="inicio">
+
+        <h1>Kiosko Benancio</h1>
+
+        <p>
+            Tu kiosko barrio: prensa, golosinas,
+            bebidas y papelería
+        </p>
+
+        <nav aria-label="Navegación principal">
+
+            <ul>
+                <li>
+                    <a href="#quienes-somos">Quiénes somos</a>
+                </li>
+                <li>
+                    <a href="#productos">Productos</a>
+                </li>
+                <li>
+                    <a href="#horarios">Horarios</a>
+                </li>
+                <li>
+                    <a href="#contacto">Contacto</a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main id="contenido-principal">
+
+        <section id="quienes-somos" aria-labelledby="titulo-presentacion">
+
+            <h2 id="titulo-presentacion">Quiénes somos</h2>
+
+            <p>
+                En <strong>Kiosko Benancio</strong>
+                tenemos los mejores periódicos al mejor precio
+            </p>
+
+            <figure>
+
+                <img
+                    src="images/kiosko.jpg"
+                    alt="Ilustración del escaparate de nuestro Kiosko"
+                    width="400">
+
+                <figcaption>
+                    La fachada de nuestro kiosko
+                </figcaption>
+
+            </figure>
+
+        </section>
+
+        <section id="productos" aria-labelledby="titulo-productos">
+
+            <h2 id="titulo-productos">Nuestros Productos</h2>
+
+            <p>Estas son nuestras principales categorías</p>
+
+            <article>
+
+                <h3>Prensa y revistas</h3>
+
+                <img
+                    src="images/periodicos.jpg"
+                    alt="Periódicos y revistas en un estante"
+                    width="200">
+
+            </article>
+
+            <article>
+
+                <h3>Golosinas y bebidas</h3>
+
+                <img
+                    src="images/caramelos.png"
+                    alt="Botes de caramelos y una bebida en el mostrador"
+                    width="260"
+                    height="160">
+
+                <p>Caramelos, chicles y bebidas para llevar.</p>
+
+                <p>
+                    <strong>Precio orientativo:</strong> desde 0,50 €.
+                </p>
+
+            </article>
+
+            <article>
+
+                <h3>Material de papelería</h3>
+
+                <img
+                    src="images/cuadernos.png"
+                    alt="Cuaderno, lápices y bolígrafos sobre una mesa"
+                    width="260"
+                    height="160">
+
+                <p>
+                    Cuadernos, bolígrafos y artículos básicos para clase.
+                </p>
+
+                <p>
+                    <strong>Precio orientativo:</strong> desde 0,80 €.
+                </p>
+
+            </article>
+
+        </section>
+
+        <aside aria-labelledby="titulo-horarios">
+
+            <h2 id="titulo-horarios">AVISO PARA CLIENTES</h2>
+
+            <p>Este sábado cerramos por boda</p>
+
+        </aside>
+
+        <section id="horarios" aria-labelledby="titulo-horarios">
+
+            <h2 id="titulo-horarios">Horario de atención</h2>
+
+            <table border="1">
+
+                <caption>Horario del kioskio</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Días</th>
+                        <th scope="col">Mañana</th>
+                        <th scope="col">Tarde</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Lunes a Viernes</th>
+                        <td>9:00 a 13:00</td>
+                        <td>17:00 a 20:00</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Sábado</th>
+                        <td>10:00 a 13:00</td>
+                        <td>Cerrado</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Domingo</th>
+                        <td>Cerrado</td>
+                        <td>Cerrado</td>
+                    </tr>
+                </tbody>
+
+            </table>
+
+            <p><small>Horario de invierno</small></p>
+
+        </section>
+
+        <section id="contacto" aria-labelledby="titulo-contacto">
+
+            <h2 id="titulo-contacto">Contacta con nosotros</h2>
+
+            <p>
+                Rellena este formulario de ejemplo.
+                <strong>No envía datos a ningún servidor.</strong>
+            </p>
+
+            <form action="#contacto" method="get">
+
+                <fieldset>
+
+                    <legend>Datos de contacto</legend>
+
+                    <p>
+                        <label for="nombre">
+                            Nombre (obligatorio):
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            autocomplete="name"
+                            required
+                            minlength="2">
+                    </p>
+
+                    <p>
+                        <label for="correo">
+                            Correo electrónico (obligatorio):
+                        </label>
+
+                        <input
+                            type="email"
+                            id="correo"
+                            name="correo"
+                            autocomplete="email"
+                            required>
+                    </p>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Tu consulta</legend>
+
+                    <p>
+                        <label for="asunto">Motivo:</label>
+
+                        <select
+                            id="asunto"
+                            name="asunto"
+                            required>
+
+                            <option value="">
+                                Selecciona una opción
+                            </option>
+
+                            <option value="productos">
+                                Disponibilidad de productos
+                            </option>
+
+                            <option value="horarios">
+                                Horarios
+                            </option>
+
+                            <option value="otros">
+                                Otra consulta
+                            </option>
+
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="mensaje">
+                            Mensaje (obligatorio):
+                        </label>
+
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="5"
+                            cols="40"
+                            required
+                            minlength="10"
+                            aria-describedby="ayuda-mensaje"></textarea>
+                    </p>
+
+                    <p id="ayuda-mensaje">
+                        Escribe al menos 10 caracteres
+                        para explicar tu consulta.
+                    </p>
+
+                    <p>
+                        <input
+                            type="checkbox"
+                            id="respuesta"
+                            name="respuesta"
+                            value="si">
+
+                        <label for="respuesta">
+                            Me gustaría recibir una respuesta por correo.
+                        </label>
+                    </p>
+
+                </fieldset>
+
+                <button type="submit">
+                    Enviar consulta de prueba
+                </button>
+
+                <button type="reset">
+                    Restablecer campos
+                </button>
+
+            </form>
+
+        </section>
+
+        <footer>
+
+            <p>
+                <small>
+                    © 2026 Kiosko Benancio.
+                    Proyecto educativo de HTML5.
+                </small>
+            </p>
+
+            <p>
+                <a href="#inicio">Volver al inicio</a>
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
